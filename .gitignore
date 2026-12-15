@@ -1,1 +1,67 @@
+
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+
+# Virtual Environment
 venv/
+.venv/
+env/
+ENV/
+
+# Python Build
+build/
+dist/
+*.egg-info/
+.eggs/
+wheels/
+
+# =========================
+# IDE & Editor
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# PyInstaller
+# =========================
+*.spec
+# Hapus baris di atas jika ingin menyimpan file .spec
+
+# =========================
+# EasyOCR & PyTorch Models
+# =========================
+.easyocr/
+model/
+models/
+*.pth
+*.pt
+*.onnx
+
+# =========================
+# Output OCR
+# =========================
+output/*
+!output/.gitkeep
+
+# =========================
+# Temporary Files
+# =========================
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# =========================
+# Environment Variables
+# =========================
+.env
+.env.*
+!.env.example
