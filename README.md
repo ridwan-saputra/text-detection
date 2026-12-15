@@ -60,7 +60,7 @@ pip install -r requirements.txt
 ## Menjalankan Aplikasi
 
 ```bash
-python main.py
+python app_gui.py
 ```
 
 Catatan: Pada penggunaan pertama, EasyOCR mungkin perlu mengunduh model OCR secara otomatis. Pastikan koneksi internet tersedia.
