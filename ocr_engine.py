@@ -17,7 +17,7 @@ OUTPUT_IMAGE = OUTPUT_DIR / "result.jpg"
 OUTPUT_TEXT = OUTPUT_DIR / "result.txt"
 
 MAX_IMAGE_SIZE = 1600
-OCR_LANGUAGES = ["en"]  # Tambahkan "id" jika ingin deteksi campuran Indonesia-Inggris
+OCR_LANGUAGES = ["en", "id"]  # Tambahkan "id" jika ingin deteksi campuran Indonesia-Inggris
 CONFIDENCE_THRESHOLD = 0.50
 CPU_THREADS = 2
 
